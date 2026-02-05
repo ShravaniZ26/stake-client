@@ -1,0 +1,198 @@
+{
+  "gameId": "custom_5x3_freespins",
+  "reels": 5,
+  "rows": 3,
+  "rtp": 0.96,
+  "wincap": 10000,
+  "symbols": [
+    "W",
+    "K",
+    "Q",
+    "J",
+    "T",
+    "S",
+    "A",
+    "B",
+    "C"
+  ],
+  "paylines": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      0,
+      1,
+      2,
+      1,
+      0
+    ],
+    [
+      2,
+      1,
+      0,
+      1,
+      2
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      2,
+      2,
+      2,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      2,
+      2
+    ],
+    [
+      2,
+      2,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      2,
+      1,
+      0,
+      1
+    ]
+  ],
+  "paytable": {
+    "W": {
+      "3": 20,
+      "4": 50,
+      "5": 200
+    },
+    "S": {
+      "3": 50,
+      "4": 200,
+      "5": 500
+    },
+    "K": {
+      "3": 15,
+      "4": 40,
+      "5": 150
+    },
+    "Q": {
+      "3": 12,
+      "4": 35,
+      "5": 120
+    },
+    "J": {
+      "3": 10,
+      "4": 30,
+      "5": 100
+    },
+    "T": {
+      "3": 8,
+      "4": 25,
+      "5": 80
+    },
+    "A": {
+      "3": 15,
+      "4": 40,
+      "5": 150
+    },
+    "B": {
+      "3": 12,
+      "4": 35,
+      "5": 120
+    },
+    "C": {
+      "3": 10,
+      "4": 30,
+      "5": 100
+    }
+  },
+  "symbolConfig": {
+    "W": {
+      "name": "Wild",
+      "color": "#FFD700",
+      "emoji": "⭐",
+      "lottiePath": "/lottie/wild.json"
+    },
+    "S": {
+      "name": "Scatter",
+      "color": "#FF1493",
+      "emoji": "💎",
+      "lottiePath": "/lottie/ace.json"
+    },
+    "K": {
+      "name": "King",
+      "color": "#4169E1",
+      "emoji": "👑",
+      "lottiePath": "/lottie/king.json"
+    },
+    "Q": {
+      "name": "Queen",
+      "color": "#9370DB",
+      "emoji": "👸",
+      "lottiePath": "/lottie/queen.json"
+    },
+    "J": {
+      "name": "Jack",
+      "color": "#FF6347",
+      "emoji": "🃏",
+      "lottiePath": "/lottie/jack.json"
+    },
+    "T": {
+      "name": "Castle",
+      "color": "#32CD32",
+      "emoji": "🔟",
+      "lottiePath": "/lottie/castle.json"
+    },
+    "A": {
+      "name": "Prince",
+      "color": "#FF4500",
+      "emoji": "🅰️",
+      "lottiePath": "/lottie/prince.json"
+    },
+    "B": {
+      "name": "Princess",
+      "color": "#FFD700",
+      "emoji": "🔔",
+      "lottiePath": "/lottie/princess.json"
+    },
+    "C": {
+      "name": "Crown",
+      "color": "#DC143C",
+      "emoji": "🍒",
+      "lottiePath": "/lottie/crown.json"
+    }
+  },
+  "freeSpinsTriggers": {
+    "3": 10,
+    "4": 15,
+    "5": 20
+  }
+}

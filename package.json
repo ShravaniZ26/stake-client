@@ -1,0 +1,24 @@
+{
+  "name": "custom-5x3-slot-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-auto": "^3.0.0",
+    "@sveltejs/adapter-static": "^3.0.10",
+    "@sveltejs/kit": "^2.0.0",
+    "@sveltejs/vite-plugin-svelte": "^3.0.0",
+    "svelte": "^4.2.7",
+    "vite": "^5.0.3"
+  },
+  "dependencies": {
+    "@lottiefiles/dotlottie-svelte": "^0.8.13",
+    "gsap": "^3.12.5",
+    "lottie-web": "^5.12.2"
+  },
+  "type": "module"
+}
